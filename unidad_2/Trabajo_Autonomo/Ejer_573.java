@@ -54,12 +54,12 @@ public class Ejer_573 {
                         if (stock < min_gen) {
 					        min_gen = stock;
                         }
-				        if (stock > 2500){
+				        if (stock > 500){
 					        cont_especial = cont_especial + 1;
                             System.out.println("clasificación de productos existentes: Alta");
-                        } else if (stock == 2500){
+                        } else if (stock == 500){
                             System.out.println("clasificación de productos existentes: Normal");
-                        } else if (stock < 2500){
+                        } else if (stock < 500){
                             System.out.println("clasificación de productos existentes: Baja");
                         }
                     }
