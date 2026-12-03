@@ -37,7 +37,7 @@ public class Serie {
         // S = 1!/1 + 3!/1 - 5!/2 - 7!/3 ..........
         //
         Serie serieO = new Serie();
-        Integer n = 10;
+        Integer n = 5;
 
         Integer impar = 1;
         Integer factorial = 1;
