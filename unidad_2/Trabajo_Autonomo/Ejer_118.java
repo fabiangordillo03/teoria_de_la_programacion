@@ -26,14 +26,13 @@ public class Ejer_118 {
             for (i = 1; i <= cant_fact; i++) {
                 System.out.println("procesando factura: "+i);
                 for (j = 1; j <= CONT_REG; j++){
-                    System.out.println("ingrese el importe:" + j);
+                    System.out.println("ingrese el importe: " + j);
                     impor = sn.nextFloat();
                     while ((impor < 1) || impor > 10000 ) {
                         cant_reg_no = cant_reg_no + 1;
 				        System.out.println("ERROR, el importe no está dentro del rango");
                         System.out.println("ingrese el importe: " + j);
                         impor = sn.nextFloat();
-                    }
                     cant_reg_si += 1;
                     total_proceso = total_proceso + impor;
                     if (impor > val_mayor){
@@ -75,6 +74,7 @@ public class Ejer_118 {
             } 
 	        System.out.println ("¿desea procesar otro informe? (s: “SI”, n: “NO”)");
             respuesta = sn.next().charAt(0);
+            }
         } while (respuesta == 's' || respuesta == 'S' );
         sn.close();
 } 

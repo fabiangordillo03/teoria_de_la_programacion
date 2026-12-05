@@ -55,7 +55,7 @@ public class Ejer_122 {
 	        System.out.println("el total procesado es: " + total_procesado + " $");
 	        System.out.println("registros validos: "+ regis_val);
 	        System.out.println("registros rechazados: " + regis_no_val);
-	        System.out.println("el promedio de las notas ingresadas es: " + promedio+ " $");
+	        System.out.println("el promedio de las ventas ingresadas es: " + promedio+ " $");
 	        System.out.println ("el valor mayor registrado es: " + val_mayor+ " $");
 	        System.out.println ("el valor menor registrado es: " + val_menor+ " $");
 // se evalúa la clasificación con 37500 porque al haber 15 registros de hasta 5000 ventas su máximo es 75000 y desde su mitad se dividen entre alto y bajo	        

@@ -21,7 +21,7 @@ public class Ejer_120 {
             for (i = 1; i <= cant_repartidores; i++) {
                 System.out.println("proceso del repartidor: "+i);
                 for (j = 1; j <= CONT_REG; j++){
-                    System.out.println("ingrese la cantidad de entregas del registro:" + j);
+                    System.out.println("ingrese la cantidad de entregas del registro: " + j);
                     cant_entregas = sn.nextInt();
                     while ((cant_entregas < 0) || cant_entregas > 500 ) {
                         regis_no_val = regis_no_val + 1;
@@ -72,4 +72,3 @@ public class Ejer_120 {
         sn.close();
 } 
 }
-

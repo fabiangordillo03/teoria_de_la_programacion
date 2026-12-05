@@ -22,7 +22,7 @@ public class Ejer_119 {
             for (i = 1; i <= cant_participantes; i++) {
                 System.out.println("procesando participante: "+i);
                 for (j = 1; j <= CONT_REG; j++){
-                    System.out.println("ingrese el progreso:" + j);
+                    System.out.println("ingrese el progreso: " + j);
                     progreso = sn.nextFloat();
                     while ((progreso < 0) || progreso > 100 ) {
                         cant_reg_no = cant_reg_no + 1;
